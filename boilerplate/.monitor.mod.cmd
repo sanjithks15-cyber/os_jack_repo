@@ -1,0 +1,1 @@
+savedcmd_/home/luffy/OS-Jackfruit/boilerplate/monitor.mod := printf '%s\n'   monitor.o | awk '!x[$$0]++ { print("/home/luffy/OS-Jackfruit/boilerplate/"$$0) }' > /home/luffy/OS-Jackfruit/boilerplate/monitor.mod

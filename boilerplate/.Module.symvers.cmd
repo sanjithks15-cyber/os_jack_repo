@@ -1,0 +1,1 @@
+savedcmd_/home/luffy/OS-Jackfruit/boilerplate/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/luffy/OS-Jackfruit/boilerplate/Module.symvers -T /home/luffy/OS-Jackfruit/boilerplate/modules.order -i Module.symvers -e 
